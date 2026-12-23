@@ -49,13 +49,13 @@ kvmd:
         enabled: false
 
 otg:
-    # Raritan D2CIM-DVUSB KVM adapter, matches real lsusb output; the serial is randomly generated
-    vendor_id: 0x14DD
-    product_id: 0x1007
-    manufacturer: Raritan
-    product: D2CIM-DVUSB
-    serial: "99704888"
-    device_version: 0x0000
+    # IOGEAR 4K HDMI KVM switch (made by ATEN), matches a real usb-devices report without a serial
+    vendor_id: 0x0557
+    product_id: 0x220F
+    manufacturer: IOGEAR
+    product: 2/4-PORT 4K HDMI KVM SWITCH
+    serial: null
+    device_version: 0x0200
 
     devices:
         hid:
