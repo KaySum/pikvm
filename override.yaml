@@ -43,6 +43,7 @@ kvmd:
         type: otg
         mouse:
             absolute: false
+            horizontal_wheel: false
         mouse_alt:
             device: "" # Otherwise the V4 also adds an absolute mouse
     msd:
