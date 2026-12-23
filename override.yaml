@@ -67,6 +67,7 @@ otg:
         audio:
             enabled: true # Create the USB audio device (needed for the mic)
             start: true # Connect it to the computer at boot
+            name: IOGEAR Audio Input # Made-up label, not from a real device
             mic:
                 enabled: true
             # USB speakers, not HDMI audio
