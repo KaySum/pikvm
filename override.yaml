@@ -49,6 +49,14 @@ kvmd:
         enabled: false
 
 otg:
+    # Plugable UD-3900 dock; the serial is randomly generated
+    vendor_id: 0x17E9
+    product_id: 0x4323
+    manufacturer: DisplayLink
+    product: Plugable UD-3900
+    serial: "99704888"
+    device_version: 0x3100
+
     devices:
         hid:
             keyboard:
