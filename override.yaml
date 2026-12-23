@@ -38,3 +38,42 @@
 #        vncauth:
 #            enabled: true # Enable auth via /etc/kvmd/vncpasswd
 
+kvmd:
+    hid:
+        type: otg
+    msd:
+        type: disabled
+    atx:
+        type: disabled
+    log_reader:
+        enabled: false
+
+otg:
+    devices:
+        hid:
+            keyboard:
+                start: true
+            mouse:
+                start: true
+        audio:
+            enabled: true # Create the USB audio device (needed for the mic)
+            start: true # Connect it to the computer at boot
+            mic:
+                enabled: true
+            # USB speakers, not HDMI audio
+            speakers:
+                enabled: false
+        msd:
+            start: false
+        drives:
+            enabled: false
+            start: false
+        serial:
+            enabled: false
+            start: false
+        ethernet:
+            enabled: false
+            start: false
+        camera:
+            enabled: false
+            start: false
