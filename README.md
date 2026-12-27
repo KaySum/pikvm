@@ -26,13 +26,19 @@ Check the hardware overrides (after the reboot):
 curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/identity/check-hid-descriptors.sh | bash
 ```
 
+Keybinds: Caps Lock sends Escape, Left Alt sends Cmd (reload the web UI after; again after every update):
+
+```bash
+curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/keybinds/set-all.sh
+```
+
 Undo the settings (restores the stock `override.yaml`, keeping a backup):
 
 ```bash
 rw && cp --backup=numbered /usr/share/kvmd/configs.default/kvmd/override.yaml /etc/kvmd/; ro
 ```
 
-Undo the hardware overrides (reinstalls KVMD):
+Undo the hardware overrides and keybinds (reinstalls KVMD):
 
 ```bash
 rw && pacman -S kvmd && reboot
