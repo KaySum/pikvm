@@ -11,19 +11,19 @@ rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/override.ya
 HDMI monitor identity (BenQ GW2480, 1080p 60 Hz):
 
 ```bash
-rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/benq-gw2480.hex -o /tmp/edid.hex && kvmd-edidconf --import=/tmp/edid.hex --apply; ro
+rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/identity/benq-gw2480.hex -o /tmp/edid.hex && kvmd-edidconf --import=/tmp/edid.hex --apply; ro
 ```
 
 Hardware overrides (again after every update):
 
 ```bash
-curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/set-all.sh && reboot
+curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/identity/set-all.sh && reboot
 ```
 
 Check the hardware overrides (after the reboot):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/check-hid-descriptors.sh | bash
+curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/identity/check-hid-descriptors.sh | bash
 ```
 
 Undo the settings (restores the stock `override.yaml`, keeping a backup):
