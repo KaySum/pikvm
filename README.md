@@ -7,7 +7,7 @@ Makes a PiKVM V4 Mini look like ordinary hardware to the connected computer, and
 | Settings | IOGEAR KVM switch USB identity, relative mouse, unused features off |
 | Monitor | BenQ GW2480, 1080p 60 Hz |
 | Hardware | 5 mouse buttons, 3 keyboard LEDs, mono mic |
-| Keybinds | Caps Lock → Escape, Left Alt → Cmd |
+| Keybinds | Caps Lock → Escape, Right Ctrl → Cmd |
 
 Each PiKVM gets its own USB and monitor serial numbers, which stay the same when you run this again.
 

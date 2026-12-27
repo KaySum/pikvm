@@ -5,7 +5,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-for script in set-caps-escape.sh set-left-alt-cmd.sh; do
+for script in set-caps-escape.sh set-right-ctrl-cmd.sh; do
     echo "== $script"
     bash "$script"
 done
