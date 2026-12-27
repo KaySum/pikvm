@@ -8,6 +8,12 @@ Settings (replaces the existing `override.yaml`):
 rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/override.yaml -o /etc/kvmd/override.yaml; ro
 ```
 
+HDMI monitor identity (BenQ GW2480, 1080p 60 Hz):
+
+```bash
+rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/benq-gw2480.hex -o /tmp/edid.hex && kvmd-edidconf --import=/tmp/edid.hex --apply; ro
+```
+
 Hardware overrides (again after every update):
 
 ```bash
@@ -30,4 +36,10 @@ Undo the hardware overrides (reinstalls KVMD):
 
 ```bash
 rw && pacman -S kvmd && reboot
+```
+
+Undo the HDMI monitor identity (V4 Mini):
+
+```bash
+rw && kvmd-edidconf --import-preset=v4mini --apply; ro
 ```
