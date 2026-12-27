@@ -9,6 +9,8 @@ Makes a PiKVM V4 Mini look like ordinary hardware to the connected computer, and
 | Hardware | 5 mouse buttons, 3 keyboard LEDs, mono mic |
 | Keybinds | Caps Lock → Escape, Left Alt → Cmd |
 
+Each PiKVM gets its own USB and monitor serial numbers, which stay the same when you run this again.
+
 Run all commands on the PiKVM as root.
 
 ## Apply everything
@@ -31,16 +33,16 @@ rw && pacman -S kvmd && cp --backup=numbered /usr/share/kvmd/configs.default/kvm
 
 ### Settings
 
-Replaces `override.yaml` without a backup. Reboot to apply.
+Your old `override.yaml` is backed up. Reboot to apply.
 
 ```bash
-rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/override.yaml -o /etc/kvmd/override.yaml; ro
+curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/set-settings.sh
 ```
 
 ### Monitor
 
 ```bash
-rw && curl -fsSL https://raw.githubusercontent.com/KaySum/pikvm/main/identity/benq-gw2480.hex -o /tmp/edid.hex && kvmd-edidconf --import=/tmp/edid.hex --apply; ro
+curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/identity/set-monitor.sh
 ```
 
 ### Hardware

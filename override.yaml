@@ -55,12 +55,12 @@ kvmd:
 
 otg:
     # IOGEAR 4K HDMI KVM switch (made by ATEN), matches a real usb-devices report;
-    # the serial is randomly generated, the real switch appears to have none
+    # the real switch appears to have no serial, set-settings.sh fills in one unique to each PiKVM
     vendor_id: 0x0557
     product_id: 0x220F
     manufacturer: IOGEAR
     product: 2/4-PORT 4K HDMI KVM SWITCH
-    serial: "99704888"
+    serial: "00000000"
     device_version: 0x0200
 
     devices:
