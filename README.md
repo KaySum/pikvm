@@ -38,6 +38,12 @@ Keybinds: Caps Lock sends Escape, Left Alt sends Cmd (reload the web UI after; a
 curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/keybinds/set-all.sh
 ```
 
+Undo everything at once (V4 Mini; back to stock, with the old `override.yaml` backed up):
+
+```bash
+rw && pacman -S kvmd && cp --backup=numbered /usr/share/kvmd/configs.default/kvmd/override.yaml /etc/kvmd/ && kvmd-edidconf --import-preset=v4mini --apply && reboot || ro
+```
+
 Undo the settings (restores the stock `override.yaml`, keeping a backup):
 
 ```bash
