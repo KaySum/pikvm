@@ -2,6 +2,12 @@
 
 Run on the PiKVM as root.
 
+Apply everything at once (again after every update; the old `override.yaml` is backed up):
+
+```bash
+curl -fsSL https://github.com/KaySum/pikvm/archive/main.tar.gz | tar xz -C /tmp && bash /tmp/pikvm-main/set-all.sh && reboot
+```
+
 Settings (replaces the existing `override.yaml`):
 
 ```bash
